@@ -1,0 +1,22 @@
+{
+  "name": "dutuna-cskh",
+  "private": true,
+  "version": "2.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/migrate.mjs",
+    "db:migrate": "node scripts/migrate.mjs",
+    "test": "node --experimental-transform-types --no-warnings scripts/smoke-test.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.7.0"
+  }
+}
